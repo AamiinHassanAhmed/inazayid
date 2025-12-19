@@ -14,7 +14,7 @@ const blogPosts = [
   {
     image: "/graphic2.jpg",
     date: "08 Feb, 23",
-    title: "How to Win The Attention of New Clients: Tips & Tricks",
+    title: "New Clients: Tips & Tricks",
     author: {
       name: "Sarah Jones",
  avatar: "/Adobe Express - file.png",    },
@@ -23,7 +23,7 @@ const blogPosts = [
   {
     image: "/graphic3.jpg",
     date: "08 Feb, 23",
-    title: "Business Agencies vs Advertising Agencies",
+    title: "Business Agencies vs Advertising is good Agencies",
     author: {
       name: "Tom Wilson",
       avatar: "/Adobe Express - file.png",
@@ -33,7 +33,7 @@ const blogPosts = [
   {
     image: "/graphic3.jpg",
     date: "08 Feb, 23",
-    title: "Business Agencies vs Advertising Agencies",
+    title: "Business Agencies is baad vs Advertising Agencies",
     author: {
       name: "Tom Wilson",
       avatar: "/Adobe Express - file.png",
@@ -43,7 +43,7 @@ const blogPosts = [
   {
     image: "/graphic3.jpg",
     date: "08 Feb, 23",
-    title: "Business Agencies vs Advertising Agencies",
+    title: "Business Agencies is good vs Advertising Agencies",
     author: {
       name: "Tom Wilson",
       avatar: "/Adobe Express - file.png",
@@ -53,7 +53,7 @@ const blogPosts = [
   {
     image: "/graphic3.jpg",
     date: "08 Feb, 23",
-    title: "Business Agencies vs Advertising Agencies",
+    title: "Business Agencies is baadvs Advertising Agencies",
     author: {
       name: "Tom Wilson",
       avatar: "/Adobe Express - file.png",
